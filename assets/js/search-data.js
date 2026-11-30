@@ -107,8 +107,8 @@ ninja.data = [{
           description: "",
           section: "Events",handler: () => {
               window.location.href = "/events/2026-09-25-fall-kick-off/";
-            },},{id: "events-nyc-psychometrics-event-ben-domingue",
-          title: 'NYC Psychometrics Event: Ben Domingue',
+            },},{id: "events-answers-at-scale-settling-psychometric-questions-with-the-item-response-warehouse",
+          title: 'Answers at Scale: Settling Psychometric Questions with the Item Response Warehouse',
           description: "",
           section: "Events",handler: () => {
               window.location.href = "/events/2026-12-11-ben-domingue/";
