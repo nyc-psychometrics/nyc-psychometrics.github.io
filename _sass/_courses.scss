@@ -364,12 +364,29 @@
   }
 }
 
+.event-speaker-photo {
+  float: right;
+  width: 14rem;
+  max-width: 40%;
+  margin: 0.25rem 0 1rem 1.5rem;
+  border-radius: 0.5rem;
+}
+
 .event-back {
+  clear: both;
+
   margin-top: 2.5rem;
   font-size: 0.9rem;
 }
 
 @media (max-width: 640px) {
+  .event-speaker-photo {
+    float: none;
+    display: block;
+    max-width: 100%;
+    margin: 0 auto 1.25rem;
+  }
+
   .event-facts {
     grid-template-columns: 1fr;
     gap: 0.15rem;

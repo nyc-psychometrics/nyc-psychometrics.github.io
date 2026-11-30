@@ -47,6 +47,11 @@ layout: default
         <dd>{{ page.location }}</dd>
       {% endif %}
 
+      {% if page.rsvp %}
+        <dt>RSVP</dt>
+        <dd><a href="{{ page.rsvp }}">RSVP form</a></dd>
+      {% endif %}
+
       {% if page.link %}
         <dt>More info</dt>
         <dd>
@@ -56,6 +61,14 @@ layout: default
     </dl>
 
     <div id="markdown-content">
+      {% if page.speaker_image %}
+        <img
+          class="event-speaker-photo"
+          src="{{ page.speaker_image | relative_url }}"
+          alt="{{ page.speaker | default: 'Speaker' }}"
+          loading="lazy"
+        >
+      {% endif %}
       {{ content }}
     </div>
 
